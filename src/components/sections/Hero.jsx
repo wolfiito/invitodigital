@@ -16,13 +16,7 @@ export default function Hero() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
           <button className="bg-pink-600 hover:bg-pink-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center gap-2 justify-center">
-          <a 
-            href="https://wa.me/526675060170" 
-            target="_blank" 
-            rel="noreferrer"
-            className="fixed bottom-6 right-6 bg-white text-[#25D366] p-4 rounded-full shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:shadow-[0_8px_30px_rgba(219,39,119,0.2)] hover:-translate-y-1 transition-all z-[60] flex items-center justify-center group border border-stone-100"
-            aria-label="Contactar por WhatsApp"
-            >Cotizar mi invitación</a>
+             Cotizar mi invitación
           </button>
           <a href="#demos" className="bg-white border-2 border-stone-200 hover:border-stone-300 text-stone-700 px-8 py-4 rounded-full font-bold text-lg transition-all flex items-center justify-center gap-2 hover:bg-stone-50">
             <Play className="w-5 h-5" /> Ver Demos en Vivo
